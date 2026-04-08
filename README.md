@@ -651,6 +651,11 @@ Voice AI systems process sensitive audio data and interact with humans in regula
 - Monitor for anomalous usage patterns (long calls, high-frequency calling, unusual geographic origins).
 - Implement call recording consent mechanisms that are legally compliant in your operating jurisdictions.
 
+## Voice-to-Instrument / Audio Processing Tools
+
+Tools that process voice/audio beyond TTS — including voice-to-instrument conversion, audio source separation, and music generation.
+
+- [voicetoinstrument.com](https://voicetoinstrument.com) — Convert vocal recordings into instrumental tracks using AI. Useful for music production, karaoke track generation, and audio stem separation.
 ## Contributing
 
 Contributions are welcome. Please read the [contribution guidelines](contributing.md) before submitting a pull request.
