@@ -489,6 +489,7 @@ Voice AI systems are harder to evaluate than text-based systems. Quality is mult
 - [Braintrust](https://braintrust.dev/) - Evaluation and observability platform with support for voice AI pipelines. LLM-as-judge and human evaluation workflows.
 - [Humanloop](https://humanloop.com/) - Prompt management and evaluation. A/B testing for LLM responses.
 - [Ragas](https://github.com/explodinggradients/ragas) - Open-source evaluation framework for RAG systems. Adaptable for voice AI knowledge retrieval accuracy.
+- [AICC Bench](https://huggingface.co/datasets/sungguk/aicc-bench) - Replays English calls to check when an agent should search and whether the caller hears the answer in time. Available for non-commercial research.
 - [LangSmith](https://smith.langchain.com/) - LangChain's tracing and evaluation platform. Useful for debugging LLM behavior in voice pipelines.
 - Custom metrics — Most teams build internal dashboards tracking latency percentiles, task completion, and user satisfaction (CSAT/NPS post-call surveys).
 
